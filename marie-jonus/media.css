@@ -1,0 +1,68 @@
+    @media only screen and (min-width:200px) and (max-width: 575px) {
+        .banner-1{
+            height: 70vh !important;
+            background-position: center;
+        }
+        .c-1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 127% !important;
+}
+.c-1 h1 {
+    font-size: 47px !important;
+}
+.c-2 {
+           height: 436px !important;
+    padding-bottom: 20px;
+    width: 409px !important;
+}
+.b-3 {
+    height: 364px !important;
+    width: 305px !important;
+}
+.b-4 {
+    height: 393px !important;
+    width: 398px !important;
+}
+
+    .banner-7 {
+        height: 378px !important;
+        width: 381px !important;
+        padding-bottom: 10px;
+    }
+    .c-7 {
+    color: white;
+    display: flex
+;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    text-align: center;
+    height: 424px !important;
+}
+
+
+
+
+        .r-1{
+            display: block !important;
+        }
+        .last{
+            width: 393px;
+        }
+        .c-media{
+            padding-left: 100px !important;
+
+        }
+        .media-c{
+            flex-direction: row-reverse;
+        }
+
+
+
+
+
+    }
